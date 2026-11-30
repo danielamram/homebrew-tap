@@ -3,6 +3,7 @@
 Homebrew casks by Daniel Amram.
 
 ```sh
+brew trust danielamram/tap
 brew install danielamram/tap/whysoslow
 ```
 
