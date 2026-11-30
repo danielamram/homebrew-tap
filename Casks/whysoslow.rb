@@ -1,6 +1,6 @@
 cask "whysoslow" do
-  version "0.1.0"
-  sha256 "119d2d56d3649387dd2c2f6a66acc18a41a1b0e744af0814320343bfab9c042f"
+  version "0.1.1"
+  sha256 "8c949bcabf92952c043cfa6a874b9716ada753b5370e6e9ef9e56f58a2438876"
 
   url "https://github.com/danielamram/whysoslow/releases/download/v#{version}/WhySoSlow-#{version}.zip"
   name "WhySoSlow"
